@@ -4,6 +4,6 @@ Dni oznaczone krzyżykiem - to dni w których reviewer nie jest zobowiązany zro
 |:--------:|:--:|:--:|:--:|:--:|:--:|---:|:--:|
 | @kaplonpaulina|    |    |    |    |    |    |   
 | @pectom       |    |    |    |    |    |    |   
-| @maciekb05    |    |    |    |    |    |    |   
+| @maciekb05    |    |    |    |    | XX |    |   
 | @Qwebeck      |    |    |    |    |    |    |   
 | @Sig00rd      |    |    |    |    |    |    |   
