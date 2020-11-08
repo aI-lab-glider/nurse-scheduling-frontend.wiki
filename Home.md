@@ -1,4 +1,4 @@
-# Przydatne linki:
+## Przydatne linki:
 
 * [najnowsza wersja filmiku prezentującego projekt](https://www.youtube.com/watch?v=AXOOh3AD_gE)
 * [szczegółowy opis projektu oraz tego co udało się zrobić w MVP](https://docs.google.com/document/d/1v_JVDTkbgtpTWG_NclmCI_nuYb471PTUyE65CJ-aXC4/edit?usp=sharing)
