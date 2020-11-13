@@ -12,6 +12,6 @@
 2. Reviewerzy mają 1 dzień na zrobienie review
     - Reviewerzy są odpowiedzialni za pingowanie twórcy, żeby wprowadził zmiany
     - Twórca ma 1 dzień na odniesienie się do komentarzy (zmiany może wprowadzić później)
-3. Jeden z reviewerów (ten co ostatni approvuje patrzy) merguje PR do developa
+3. Jeden z reviewerów (ten co ostatni approvuje patrzy) merguje PR do developa; robiąc merge ze squashem
 
 Jeśli PR jest specyficzny, można nagiąć zasady !
