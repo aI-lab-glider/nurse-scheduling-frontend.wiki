@@ -1,4 +1,4 @@
-## Workflow
+## Git workflow
 1. Pull Request (najlepiej do środy)
     - **MAŁE** zmiany (do 5 plików i 300 linijek, chyba, że generowane - wtedy napisać które pliki są generowane automatycznie)
     - Review powinno zająć do 20-30 minut
