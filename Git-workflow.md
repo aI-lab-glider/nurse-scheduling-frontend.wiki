@@ -15,3 +15,8 @@
 3. Jeden z reviewerów (ten co ostatni approvuje patrzy) merguje PR do developa; robiąc merge ze squashem
 
 Jeśli PR jest specyficzny, można nagiąć zasady !
+
+## Przykazania 
+1. Nie przeprowadzamy refactoringu. Jeśli uważamy, że refactoring jest konieczny to dodajemy taska do bugów.
+2. Jeśli zauważamy buga to dodajemy go na Tarze. Uprzednio upewniamy się, że ten błąd nie został już wcześniej wychwycony.
+
