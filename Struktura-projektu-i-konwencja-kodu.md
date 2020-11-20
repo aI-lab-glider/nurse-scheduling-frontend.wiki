@@ -2,7 +2,7 @@
 Dajemy nazwy plikom w kebab-case'ie.
 Typy plików:
 - helper - zgrupowane są statyczne metody, niepasujące do logiki/modelu
-- model - interfejsy, klasy abstrakcyjne, enumy, stałe  
+- model - interfejsy, klasy abstrakcyjne, enumy, stałe, klasy które nie pracują ze stanem aplikacji i nie są helperami
 - component - posiada swój lokalny stan. Jeśli stan lokalny wpływa na stan globalny to wywołuje funkcje z logiki, która zmienia 
 - logic - funkcje które pracują ze stanem
 
