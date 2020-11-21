@@ -2,8 +2,8 @@ Dni oznaczone krzyżykiem - to dni w których reviewer nie jest zobowiązany zro
 
 |Reviewer  | Pon. | Wt. | Śr. | Czw. | Pt. | Sob. | Niedz.
 |:--------:|:--:|:--:|:--:|:--:|:--:|---:|:--:|
-| @kaplonpaulina|    |    |    |    |    |    |   
-| @pectom       |    |    |    |    |    |    |   
-| @maciekb05    |    | X  |    |    | X  |    |   
-| @Qwebeck      |    |    |    |    |    |    |   
-| @Sig00rd      |    |    |    |    | X  |  X | X
+| [Paulina Kaplon](https://github.com/kaplonpaulina) |    |    |    |    |    |    |   
+| [Tomasz Pęcak](https://github.com/pectom)  |    |    |    |    |    |    |   
+| [Maciej Bielech](https://github.com/maciekb05) |    | X  |    |    | X  |    |   
+| [Bohdan Forostianyi](https://github.com/qwebeck)      |    |    |    |    |    |    |   
+| [Szymon Fugas](https://github.com/Sig00rd) |    |    |    |    | X  |  X | X
