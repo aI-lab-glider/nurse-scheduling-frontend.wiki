@@ -18,3 +18,4 @@ Dni oznaczone krzyżykiem - to dni w których reviewer nie jest zobowiązany zro
 * [dysk Google z różnościami](https://drive.google.com/drive/folders/1mFHL0JNzM8u8TvN3TOWQvQNwtxr_Wfvi?usp=sharing)
 * [Tara](https://app.tara.ai/nurse-scheduling)
 * [Figma z designem](https://www.figma.com/file/YJhIgkm7AHuBIOOaHBCaql/NSP?node-id=0%3A1)
+* [Deploy z Netlify](https://nurse-scheduling.netlify.app/)
