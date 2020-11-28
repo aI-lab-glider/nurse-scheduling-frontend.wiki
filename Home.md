@@ -8,6 +8,12 @@ Dni oznaczone krzyżykiem - to dni w których reviewer nie jest zobowiązany zro
 | [Maciej Bielech](https://github.com/maciekb05) |    | X  |    |    | X  |    |   
 | [Bohdan Forostianyi](https://github.com/qwebeck)      |    |    |    |    |    |    |   
 | [Szymon Fugas](https://github.com/Sig00rd) |    |    |    |    | X  |  X | X
+| [Dmytro Kuzmin](https://github.com/Dimonium-239) |    |    |    |    |    |    |   
+| [Agata Cyra](https://github.com/Ehevi) |    |  |    |    |   |    |   
+| [Klaudia Kromołowska](https://github.com/KlaudiaKromolowska)  |    |    |    |    |    |    |   
+| [Vyacheslav Trushkov](https://github.com/VVlovsky) |    |  |    |    |   |    |   
+| [Illia Bannitsyn](https://github.com/Dushess0) |    |    |    |    |  |   | 
+| [Karolina Filipiuk](https://github.com/KarolinaFilipiuk) |    |    |    |    |  |   | 
 
 ## Przydatne linki:
 
