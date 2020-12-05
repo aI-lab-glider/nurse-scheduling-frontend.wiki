@@ -1,4 +1,4 @@
-# Pierwsza propozycja do przeglądnięcia
+# Stylowanie aplikacji
 1. Szukamy czy jest odpowiedni komponent MaterialUI spełniający nasze zadanie
 2. Sprawdzamy czy komponent z MaterialUI:
  * jest podobny do tego co mamy zaimplementować (jak w Figmie) 
