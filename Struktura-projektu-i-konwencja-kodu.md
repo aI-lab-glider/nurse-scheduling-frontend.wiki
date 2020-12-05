@@ -23,8 +23,9 @@ functionThatAcceptsCallbackAsParameter(()=> {
 })
 ```
 ### Komponenty
-Używamy komponentów funkcyjnych.
-Propsy do nich przekazujemy przy pomocy interaface'ów o nazwie [nazwaKomponentu]Options
+1. Używamy komponentów funkcyjnych.
+2. Nazwy komponentów złożonych z wielu komponentów mają zawierać w sobie słówko Component np. ScheduleComponent dla komponentów prostych takich jak nie trzeba tego określać np. Button
+3. Opcje przekazujemy przy pomocy interaface'ów o nazwie [nazwaKomponentu]Options
 ```typescript
 
 interface ExampleOptions {
