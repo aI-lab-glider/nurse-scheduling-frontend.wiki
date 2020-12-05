@@ -6,6 +6,7 @@
  
 3a. Jeśli któryś z warunków z punktu 2 jest spełniony wybieramy komponent z Materiala.    
 4a. Komponenty Materiala stylujemy w tym samym folderze co komponent, w pliku o nazwie [nazwaKomponentuZMateriala]-style.ts 
+
 3b. Jeśli żaden z warunków nie jest spełniony to piszemy swój komponent nie używając materiala np. jak dla Buttona: 
 ```
 export default function Button(options: ButtonOptions): JSX.Element {
