@@ -22,3 +22,20 @@ functionThatAcceptsCallbackAsParameter(()=> {
     console.log('Callback');
 })
 ```
+### Komponenty
+Propsy do komponentów przekazujemy przy pomocy interaface'ów o nazwie [nazwaKomponentu]Options
+```typescript
+
+interface ExampleOptions {
+  name: string;
+}
+
+export default function Example({ name }: ExampleOptions): JSX.Element {
+  return (
+    <>
+      <h1>{name}</h1>
+    </>
+  );
+}
+
+```
