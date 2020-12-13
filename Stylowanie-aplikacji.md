@@ -6,7 +6,7 @@
 
 ### Któryś z warunków z punktu 2 jest spełniony 
 1. Wybieramy komponent z Materiala.
-2. Tworzymy plik o nazwie [nazwaKomponentuZMateriala]-style.ts i umieszczamy go w tym samym folderze co komponent. 
+2. Style tworzymy w tym samym pliku co komponent
 
 ### Żaden z warunków nie jest spełniony 
 1. Piszemy swój komponent nie używając materiala np. tak jak Button: 
