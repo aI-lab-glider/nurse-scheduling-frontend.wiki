@@ -13,7 +13,7 @@ Dni oznaczone krzyżykiem - to dni w których reviewer nie jest zobowiązany zro
 | [Klaudia Kromołowska](https://github.com/KlaudiaKromolowska)  |    |    |    |    |    |    |   
 | [Vyacheslav Trushkov](https://github.com/VVlovsky) | Х |  |    |    |   |    | Х 
 | [Illia Bannitsyn](https://github.com/Dushess0) |    |    |    |    |  |   | 
-| [Karolina Filipiuk](https://github.com/KarolinaFilipiuk) |    |    |    |    |  |   | 
+
 
 ## Przydatne linki:
 
