@@ -17,3 +17,4 @@ interface ErrorsPayload {
 4. Przenieść trzy componenty do jednego, bo przyjmują podobne propsy i nigdy nie będą używane jako osobne: `NameTable`, `SummaryTable`, `ShiftTable`
 5. Zmienić `Options` na `Props`?
 6. Dodać `page` zamiast `component` do komponentów które są stronami
+7. Zmienić lokalizację `WorkerDrawerComponent`
