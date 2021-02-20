@@ -20,3 +20,13 @@ constructor() {
 ## Czemu się pojawiał 
 Problem był związany z tym, że w momencie odświeżania stanu w przypadku jeśli stan był pusty to aplikacja się robiła request do bazy danych. Jeśli do bazy danych był wczytany pusty grafik, to po takim requeście on był wyciągany i wrzucany do stanu aplikacji ( stan aplikacji się updatował na nowy pusty grafik ). Aplikacja reagowała na ten update i z racji tego, że nowy stan był pusty, robiła nowy request do bazy danych. I tak w kółko.
 Teraz ten bug już jest poprawiony
+
+# To import Sass files you need to install node-sass
+![sass](https://imgur.com/etNZ0O7)
+
+Problem jest z tym, że wersja `node.js` która aktualnie jest używana nie wspiera biblioteki `node-sass`
+
+## Jak rozwiązać
+Zmienić wersję node na <=14.
+Najłatwiej, chyba, za pomocą tej utylity
+https://github.com/nvm-sh/nvm
