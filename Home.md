@@ -1,20 +1,3 @@
-## Dostępność członków projektu
-Dni oznaczone krzyżykiem - to dni w których reviewer nie jest zobowiązany zrobić review w ciągu 24 godzin.
-
-|Reviewer  | Pon. | Wt. | Śr. | Czw. | Pt. | Sob. | Niedz.
-|:--------:|:--:|:--:|:--:|:--:|:--:|---:|:--:|
-| [Paulina Kaplon](https://github.com/kaplonpaulina) |    |    |    |    |    |    |   
-| [Tomasz Pęcak](https://github.com/pectom)  |    |    |    |    |    |    |X   
-| [Maciej Bielech](https://github.com/maciekb05) |    | X  |    |    | X  |    |   
-| [Bohdan Forostianyi](https://github.com/qwebeck)      |    |    |    |    |    |    |   
-| [Szymon Fugas](https://github.com/Sig00rd) |    |    |    |    | X  |  X | X
-| [Dmytro Kuzmin](https://github.com/Dimonium-239) |    |    |    |    |    |    |   
-| [Agata Cyra](https://github.com/Ehevi) |    | X |    |    |   |    |   
-| [Klaudia Kromołowska](https://github.com/KlaudiaKromolowska)  |    |    |    |    |    |    |   
-| [Vyacheslav Trushkov](https://github.com/VVlovsky) | Х |  |    |    |   |    | Х 
-| [Illia Bannitsyn](https://github.com/Dushess0) |    |    |    |    |  |   | 
-
-
 ## Przydatne linki:
 
 * [najnowsza wersja filmiku prezentującego projekt](https://www.youtube.com/watch?v=AXOOh3AD_gE)
