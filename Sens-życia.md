@@ -1,0 +1,1 @@
+Programować i rozwijać nurse scheduling
